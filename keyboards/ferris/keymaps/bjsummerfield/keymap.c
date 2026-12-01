@@ -74,8 +74,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                           DOTANAV, _______, _______, _______
     ),
     [_NAV] = LAYOUT(
-        KC_NO,   KC_WH_D, KC_MS_U, KC_WH_U, KC_NO,         KC_NO,   KC_BTN1, KC_UP,   KC_BTN2, KC_NO,
-        KC_LSFT, KC_MS_L, KC_MS_D, KC_MS_R, KC_NO,         KC_NO,   KC_LEFT, KC_DOWN, KC_RGHT, KC_NO,
+        KC_NO,   MS_WHLD, MS_UP, MS_WHLU, KC_NO,         KC_NO,   MS_BTN1, KC_UP,   MS_BTN2, KC_NO,
+        KC_LSFT, MS_LEFT, MS_DOWN, MS_RGHT, KC_NO,         KC_NO,   KC_LEFT, KC_DOWN, KC_RGHT, KC_NO,
         KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,         KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,
                                           SYMBOL, _______, _______, _______
     ),
